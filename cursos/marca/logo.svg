@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0B5D45"/><stop offset="1" stop-color="#14946B"/></linearGradient>
+  </defs>
+  <!-- ícone: célula de planilha com barras subindo -->
+  <g transform="translate(20,20)">
+    <rect x="0" y="0" width="160" height="160" rx="34" fill="url(#g)"/>
+    <g stroke="#ffffff" stroke-opacity=".22" stroke-width="3">
+      <line x1="0" y1="53" x2="160" y2="53"/><line x1="0" y1="107" x2="160" y2="107"/>
+      <line x1="53" y1="0" x2="53" y2="160"/><line x1="107" y1="0" x2="107" y2="160"/>
+    </g>
+    <rect x="30" y="96" width="24" height="40" rx="5" fill="#ffffff"/>
+    <rect x="68" y="70" width="24" height="66" rx="5" fill="#ffffff"/>
+    <rect x="106" y="38" width="24" height="98" rx="5" fill="#FFB627"/>
+    <path d="M36 86 L80 58 L118 28" fill="none" stroke="#FFB627" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="118" cy="28" r="8" fill="#FFB627"/>
+  </g>
+  <g font-family="'Sofia Sans Condensed','Arial Narrow',Arial,sans-serif">
+    <text x="205" y="98" font-size="64" font-weight="800" fill="#10241D" textLength="530" lengthAdjust="spacingAndGlyphs">Dados na Prática</text>
+    <text x="207" y="146" font-size="30" font-weight="600" fill="#0B6E4F" textLength="530" lengthAdjust="spacingAndGlyphs">Excel · Power BI · do básico ao avançado</text>
+  </g>
+</svg>
