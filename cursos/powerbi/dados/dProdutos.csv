@@ -1,0 +1,16 @@
+﻿ID_Produto;Produto;Categoria;Custo_Unitario;Preco_Lista
+P001;"Notebook 14""";Informática;2300;3499
+P002;Mouse sem fio;Informática;35;89
+P003;Teclado mecânico;Informática;140;299
+P004;"Monitor 24""";Informática;620;999
+P005;Headset;Áudio;90;199
+P006;Caixa de som Bluetooth;Áudio;120;259
+P007;Fone in-ear;Áudio;45;119
+P008;Smartphone;Telefonia;1200;1899
+P009;Capa de celular;Telefonia;8;39
+P010;Carregador turbo;Telefonia;25;79
+P011;Cadeira gamer;Móveis;480;899
+P012;Mesa para escritório;Móveis;350;649
+P013;Webcam Full HD;Informática;110;229
+P014;Impressora multifuncional;Informática;520;849
+P015;Smartwatch;Telefonia;310;599

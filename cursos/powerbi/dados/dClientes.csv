@@ -1,0 +1,301 @@
+﻿ID_Cliente;Nome;Sexo;Data_Nascimento;Cidade;UF;Regiao;Segmento;Data_Cadastro
+C0001;Carla Silva;M;2001-08-19;Rio de Janeiro;RJ;Sudeste;Pequena Empresa;2024-10-02
+C0002;Natália Oliveira;M;1976-06-17;Belém;PA;Norte;Pessoa Física;2023-10-11
+C0003;Larissa Lima;F;1966-11-15;Porto Alegre;RS;Sul;Pessoa Física;2025-02-08
+C0004;Otávio Ferreira;F;1982-11-18;Brasília;DF;Centro-Oeste;Pessoa Física;2025-06-18
+C0005;Henrique Costa;M;1991-01-19;Florianópolis;SC;Sul;Pessoa Física;2025-06-06
+C0006;Marcos Pereira;F;2001-12-31;Belém;PA;Norte;Pequena Empresa;2023-07-16
+C0007;Larissa Almeida;M;1965-07-19;Belém;PA;Norte;Pessoa Física;2023-10-08
+C0008;Natália Rocha;F;1997-03-07;Belém;PA;Norte;Pequena Empresa;2023-10-07
+C0009;Carla Rocha;M;1966-06-26;Goiânia;GO;Centro-Oeste;Pessoa Física;2023-08-24
+C0010;Diego Lima;F;1963-03-02;Curitiba;PR;Sul;Pessoa Física;2024-08-22
+C0011;Wagner Oliveira;M;1970-11-09;Brasília;DF;Centro-Oeste;Pessoa Física;2023-05-13
+C0012;Larissa Pereira;M;1960-06-22;São Paulo;SP;Sudeste;Pessoa Física;2025-04-21
+C0013;Gabriela Costa;M;2001-06-29;Recife;PE;Nordeste;Pessoa Física;2024-05-03
+C0014;Wagner Silva;M;1981-07-24;Porto Alegre;RS;Sul;Pequena Empresa;2023-09-24
+C0015;Gabriela Pereira;F;1973-09-06;Brasília;DF;Centro-Oeste;Pessoa Física;2023-04-03
+C0016;Otávio Oliveira;M;2004-07-08;Porto Alegre;RS;Sul;Pessoa Física;2023-05-19
+C0017;Isabela Pereira;F;1998-06-03;Porto Alegre;RS;Sul;Corporativo;2024-06-25
+C0018;Gabriela Almeida;F;1962-06-09;Salvador;BA;Nordeste;Pessoa Física;2025-05-04
+C0019;Elisa Costa;M;1975-05-22;Porto Alegre;RS;Sul;Pessoa Física;2024-01-02
+C0020;Wagner Costa;M;1977-05-29;Goiânia;GO;Centro-Oeste;Pessoa Física;2025-04-21
+C0021;Diego Souza;F;1977-04-04;Porto Alegre;RS;Sul;Pessoa Física;2023-03-30
+C0022;Bruno Oliveira;F;2001-10-28;São Paulo;SP;Sudeste;Pessoa Física;2024-08-20
+C0023;Vanessa Lima;M;1987-11-02;Curitiba;PR;Sul;Pessoa Física;2023-03-27
+C0024;Isabela Souza;F;1997-06-06;Fortaleza;CE;Nordeste;Corporativo;2024-06-27
+C0025;Gabriela Oliveira;F;1988-01-22;Goiânia;GO;Centro-Oeste;Pessoa Física;2024-11-02
+C0026;Natália Oliveira;F;1997-06-12;Florianópolis;SC;Sul;Pessoa Física;2024-08-09
+C0027;Gabriela Oliveira;M;1989-08-22;Recife;PE;Nordeste;Pessoa Física;2024-04-22
+C0028;Carla Pereira;F;1981-06-17;Curitiba;PR;Sul;Pessoa Física;2024-04-30
+C0029;Sabrina Oliveira;M;1973-01-24;Goiânia;GO;Centro-Oeste;Pessoa Física;2023-09-07
+C0030;Paula Oliveira;F;1965-04-26;Fortaleza;CE;Nordeste;Pessoa Física;2023-07-12
+C0031;Gabriela Rocha;M;1968-05-15;Brasília;DF;Centro-Oeste;Corporativo;2023-03-11
+C0032;Vanessa Almeida;F;1978-09-19;Curitiba;PR;Sul;Pequena Empresa;2024-01-31
+C0033;Paula Silva;F;1986-03-07;Manaus;AM;Norte;Pequena Empresa;2024-10-19
+C0034;Isabela Souza;M;1977-02-18;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-05-26
+C0035;Isabela Costa;M;1984-01-21;Goiânia;GO;Centro-Oeste;Pessoa Física;2023-06-17
+C0036;Bruno Silva;F;1961-09-21;Belo Horizonte;MG;Sudeste;Pequena Empresa;2024-07-28
+C0037;Sabrina Oliveira;M;1968-07-19;Belém;PA;Norte;Pessoa Física;2024-10-19
+C0038;Wagner Santos;M;1992-10-30;Recife;PE;Nordeste;Pessoa Física;2025-01-29
+C0039;Paula Pereira;F;1986-08-26;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-09-18
+C0040;Paula Silva;M;2001-03-06;Recife;PE;Nordeste;Pequena Empresa;2023-06-19
+C0041;Gabriela Rocha;M;2004-12-16;Salvador;BA;Nordeste;Pessoa Física;2023-12-30
+C0042;Isabela Pereira;M;2000-08-24;Recife;PE;Nordeste;Pessoa Física;2024-11-24
+C0043;Carla Souza;M;1963-05-30;Rio de Janeiro;RJ;Sudeste;Pequena Empresa;2023-03-28
+C0044;Rafael Almeida;F;1978-01-22;Brasília;DF;Centro-Oeste;Pequena Empresa;2024-06-22
+C0045;Wagner Lima;M;1987-02-26;Belo Horizonte;MG;Sudeste;Corporativo;2025-06-17
+C0046;Natália Souza;M;1987-12-09;Porto Alegre;RS;Sul;Pessoa Física;2025-04-28
+C0047;Natália Costa;M;1991-01-04;Salvador;BA;Nordeste;Pessoa Física;2023-05-15
+C0048;Vanessa Souza;M;1991-10-09;Recife;PE;Nordeste;Pessoa Física;2023-01-03
+C0049;Otávio Oliveira;F;2004-11-25;Belém;PA;Norte;Pessoa Física;2023-04-12
+C0050;Fábio Ferreira;F;1972-02-14;Fortaleza;CE;Nordeste;Pessoa Física;2024-10-03
+C0051;Vanessa Souza;M;2004-04-06;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2024-01-27
+C0052;Rafael Oliveira;M;1960-07-19;Fortaleza;CE;Nordeste;Pessoa Física;2025-03-29
+C0053;Marcos Oliveira;M;1999-04-02;Belém;PA;Norte;Corporativo;2024-06-09
+C0054;Fábio Ferreira;M;2003-10-17;Curitiba;PR;Sul;Pessoa Física;2023-04-26
+C0055;Sabrina Almeida;F;2001-08-02;São Paulo;SP;Sudeste;Corporativo;2025-05-05
+C0056;Natália Almeida;M;1994-08-24;Salvador;BA;Nordeste;Pessoa Física;2023-01-17
+C0057;Fábio Oliveira;M;1963-08-11;Fortaleza;CE;Nordeste;Corporativo;2025-01-21
+C0058;Wagner Silva;M;1981-06-20;Curitiba;PR;Sul;Pequena Empresa;2024-08-30
+C0059;Rafael Costa;F;2003-05-20;Recife;PE;Nordeste;Pessoa Física;2024-09-13
+C0060;Rafael Rocha;F;1961-04-27;Goiânia;GO;Centro-Oeste;Pessoa Física;2024-06-12
+C0061;Vanessa Souza;F;1994-09-10;São Paulo;SP;Sudeste;Corporativo;2024-06-07
+C0062;Elisa Lima;F;1989-07-17;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-10-23
+C0063;Henrique Pereira;F;1966-12-22;Fortaleza;CE;Nordeste;Pessoa Física;2023-10-18
+C0064;Natália Pereira;M;1998-01-11;São Paulo;SP;Sudeste;Pessoa Física;2023-10-19
+C0065;Wagner Oliveira;M;1998-06-25;Florianópolis;SC;Sul;Corporativo;2024-10-29
+C0066;Sabrina Lima;F;1994-01-18;Florianópolis;SC;Sul;Pessoa Física;2024-10-08
+C0067;Elisa Costa;F;2000-02-18;Brasília;DF;Centro-Oeste;Pessoa Física;2023-10-23
+C0068;Vanessa Pereira;F;1972-02-20;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-11-06
+C0069;Diego Silva;F;1978-05-27;Goiânia;GO;Centro-Oeste;Pequena Empresa;2024-09-02
+C0070;Diego Silva;M;1993-06-09;Curitiba;PR;Sul;Pessoa Física;2025-01-03
+C0071;Otávio Costa;M;1972-07-08;Fortaleza;CE;Nordeste;Pessoa Física;2024-06-05
+C0072;Rafael Costa;F;1992-04-30;Fortaleza;CE;Nordeste;Pequena Empresa;2023-03-26
+C0073;Rafael Santos;M;2002-09-15;Florianópolis;SC;Sul;Pessoa Física;2024-01-13
+C0074;Vanessa Oliveira;F;1996-04-26;Porto Alegre;RS;Sul;Pessoa Física;2024-12-31
+C0075;Carla Costa;F;1995-03-20;Goiânia;GO;Centro-Oeste;Pessoa Física;2025-01-13
+C0076;Natália Santos;F;2003-09-09;Brasília;DF;Centro-Oeste;Pessoa Física;2023-04-04
+C0077;Gabriela Oliveira;M;1967-07-16;Rio de Janeiro;RJ;Sudeste;Pequena Empresa;2023-07-10
+C0078;Bruno Costa;M;1966-07-14;Manaus;AM;Norte;Pessoa Física;2023-12-02
+C0079;Marcos Almeida;M;1967-06-12;Rio de Janeiro;RJ;Sudeste;Corporativo;2025-06-15
+C0080;Isabela Pereira;M;1990-11-06;Curitiba;PR;Sul;Pessoa Física;2023-09-19
+C0081;João Santos;F;1962-10-16;Salvador;BA;Nordeste;Pessoa Física;2023-08-15
+C0082;Vanessa Pereira;F;1996-11-16;Brasília;DF;Centro-Oeste;Pessoa Física;2025-04-06
+C0083;Elisa Oliveira;M;1990-02-03;Brasília;DF;Centro-Oeste;Pessoa Física;2025-04-14
+C0084;Gabriela Souza;F;1964-12-10;Recife;PE;Nordeste;Pessoa Física;2024-05-31
+C0085;Henrique Souza;M;1981-03-25;Brasília;DF;Centro-Oeste;Pessoa Física;2024-12-28
+C0086;Tiago Lima;M;1993-09-21;Recife;PE;Nordeste;Pessoa Física;2024-04-28
+C0087;Otávio Ferreira;F;1983-10-31;Fortaleza;CE;Nordeste;Pessoa Física;2024-05-05
+C0088;Isabela Ferreira;F;1981-03-30;Fortaleza;CE;Nordeste;Pessoa Física;2024-06-01
+C0089;Ana Oliveira;M;1965-11-05;Brasília;DF;Centro-Oeste;Corporativo;2023-06-30
+C0090;Vanessa Costa;F;1989-01-27;Salvador;BA;Nordeste;Pequena Empresa;2025-05-03
+C0091;Sabrina Rocha;M;1982-01-06;Florianópolis;SC;Sul;Pessoa Física;2023-09-30
+C0092;Carla Almeida;M;1995-05-05;Recife;PE;Nordeste;Pessoa Física;2025-03-04
+C0093;Wagner Oliveira;M;1996-09-15;Curitiba;PR;Sul;Pessoa Física;2023-07-04
+C0094;Isabela Santos;F;1990-06-29;Florianópolis;SC;Sul;Pessoa Física;2024-02-22
+C0095;Paula Costa;F;1975-07-14;Florianópolis;SC;Sul;Pequena Empresa;2023-06-13
+C0096;Natália Ferreira;M;1978-07-04;Manaus;AM;Norte;Pessoa Física;2024-11-27
+C0097;Carla Rocha;M;1971-11-19;Belém;PA;Norte;Pessoa Física;2024-02-09
+C0098;Tiago Pereira;F;1982-03-01;Curitiba;PR;Sul;Pequena Empresa;2023-03-03
+C0099;Henrique Oliveira;F;1968-07-23;Fortaleza;CE;Nordeste;Pessoa Física;2023-01-29
+C0100;Wagner Lima;M;1989-08-05;Salvador;BA;Nordeste;Pessoa Física;2025-03-14
+C0101;Paula Pereira;M;1987-10-18;Goiânia;GO;Centro-Oeste;Pessoa Física;2023-06-13
+C0102;Paula Lima;F;1973-09-23;Manaus;AM;Norte;Pessoa Física;2024-09-14
+C0103;Bruno Souza;F;1994-01-10;Fortaleza;CE;Nordeste;Pessoa Física;2023-11-06
+C0104;Bruno Ferreira;M;1961-03-14;Fortaleza;CE;Nordeste;Pessoa Física;2024-07-15
+C0105;Isabela Almeida;M;1983-04-30;Porto Alegre;RS;Sul;Pessoa Física;2023-07-20
+C0106;Henrique Santos;F;1960-04-13;Fortaleza;CE;Nordeste;Pequena Empresa;2023-07-17
+C0107;Paula Pereira;M;1974-04-17;Porto Alegre;RS;Sul;Pessoa Física;2024-12-08
+C0108;Larissa Silva;F;1961-01-30;Curitiba;PR;Sul;Pessoa Física;2023-05-26
+C0109;Paula Santos;F;1987-04-30;Curitiba;PR;Sul;Pessoa Física;2023-06-13
+C0110;Otávio Santos;M;1979-11-30;Fortaleza;CE;Nordeste;Pequena Empresa;2023-10-17
+C0111;Larissa Pereira;M;1971-12-05;São Paulo;SP;Sudeste;Pequena Empresa;2023-09-27
+C0112;Wagner Pereira;M;1996-08-27;São Paulo;SP;Sudeste;Pessoa Física;2023-07-16
+C0113;Larissa Almeida;F;1993-09-28;Brasília;DF;Centro-Oeste;Pessoa Física;2024-04-04
+C0114;Larissa Souza;M;1995-10-07;Belém;PA;Norte;Pessoa Física;2024-12-28
+C0115;Bruno Pereira;M;1968-10-27;Salvador;BA;Nordeste;Pessoa Física;2025-05-30
+C0116;Henrique Lima;F;1985-10-02;Florianópolis;SC;Sul;Pessoa Física;2023-09-22
+C0117;Elisa Silva;M;1968-12-01;Manaus;AM;Norte;Pessoa Física;2025-05-27
+C0118;Ana Ferreira;F;1973-04-09;Recife;PE;Nordeste;Pessoa Física;2023-11-18
+C0119;Wagner Almeida;M;1993-06-24;São Paulo;SP;Sudeste;Pessoa Física;2024-03-23
+C0120;Marcos Pereira;F;1986-12-27;Recife;PE;Nordeste;Pessoa Física;2023-12-25
+C0121;Gabriela Silva;F;2004-12-15;Recife;PE;Nordeste;Pessoa Física;2023-07-17
+C0122;Otávio Oliveira;M;1988-07-14;Porto Alegre;RS;Sul;Pessoa Física;2024-03-09
+C0123;Sabrina Silva;F;1967-09-08;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2025-03-28
+C0124;Isabela Costa;F;1963-06-24;Fortaleza;CE;Nordeste;Pessoa Física;2023-11-25
+C0125;Marcos Oliveira;M;1984-08-19;Salvador;BA;Nordeste;Pessoa Física;2024-08-20
+C0126;Otávio Santos;F;1973-02-08;Salvador;BA;Nordeste;Pessoa Física;2023-11-09
+C0127;Carla Rocha;M;1977-07-05;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2024-11-07
+C0128;Henrique Silva;M;2002-06-04;Florianópolis;SC;Sul;Pessoa Física;2023-09-13
+C0129;Henrique Costa;F;1962-09-12;Fortaleza;CE;Nordeste;Pessoa Física;2023-06-26
+C0130;Natália Pereira;F;1978-07-15;São Paulo;SP;Sudeste;Pequena Empresa;2025-03-14
+C0131;Larissa Almeida;M;1994-08-24;Belo Horizonte;MG;Sudeste;Pessoa Física;2024-03-25
+C0132;Isabela Lima;M;1982-09-07;Fortaleza;CE;Nordeste;Corporativo;2023-06-14
+C0133;Marcos Oliveira;F;1971-07-04;Rio de Janeiro;RJ;Sudeste;Pequena Empresa;2024-11-21
+C0134;Fábio Almeida;M;1972-12-02;Salvador;BA;Nordeste;Pessoa Física;2023-12-12
+C0135;Rafael Pereira;M;1964-06-23;São Paulo;SP;Sudeste;Pessoa Física;2024-04-18
+C0136;Tiago Santos;M;1998-10-06;São Paulo;SP;Sudeste;Pessoa Física;2025-03-27
+C0137;Sabrina Souza;M;1990-11-09;São Paulo;SP;Sudeste;Pessoa Física;2023-05-07
+C0138;Marcos Pereira;F;2003-04-19;Goiânia;GO;Centro-Oeste;Pequena Empresa;2024-05-20
+C0139;Isabela Rocha;F;1991-05-07;Curitiba;PR;Sul;Pessoa Física;2025-04-17
+C0140;Wagner Santos;F;1998-06-28;Salvador;BA;Nordeste;Pessoa Física;2024-12-16
+C0141;Tiago Pereira;M;1975-11-17;Manaus;AM;Norte;Corporativo;2023-01-02
+C0142;Fábio Costa;F;1995-10-18;Brasília;DF;Centro-Oeste;Pessoa Física;2023-02-15
+C0143;Bruno Rocha;F;2001-07-28;Brasília;DF;Centro-Oeste;Pessoa Física;2024-10-26
+C0144;Elisa Lima;M;1979-10-12;Salvador;BA;Nordeste;Pessoa Física;2025-04-12
+C0145;Larissa Lima;M;1987-06-15;Florianópolis;SC;Sul;Pessoa Física;2023-02-27
+C0146;Henrique Silva;M;1997-08-02;Porto Alegre;RS;Sul;Pessoa Física;2024-03-09
+C0147;João Lima;F;1963-12-22;Salvador;BA;Nordeste;Pessoa Física;2023-07-29
+C0148;Sabrina Silva;F;1996-05-08;Florianópolis;SC;Sul;Pessoa Física;2023-07-15
+C0149;João Ferreira;F;1980-07-04;Porto Alegre;RS;Sul;Corporativo;2025-01-14
+C0150;Fábio Silva;M;1968-12-21;Belo Horizonte;MG;Sudeste;Pessoa Física;2025-06-11
+C0151;João Oliveira;M;1965-10-20;Florianópolis;SC;Sul;Pessoa Física;2025-04-24
+C0152;Otávio Oliveira;F;1982-03-06;Fortaleza;CE;Nordeste;Corporativo;2024-10-05
+C0153;Carla Costa;F;1963-06-04;Manaus;AM;Norte;Pessoa Física;2023-08-05
+C0154;João Pereira;F;1994-07-09;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2024-07-30
+C0155;Henrique Ferreira;M;2003-04-05;Porto Alegre;RS;Sul;Pessoa Física;2025-02-03
+C0156;Vanessa Rocha;M;1971-12-05;Goiânia;GO;Centro-Oeste;Pessoa Física;2023-12-26
+C0157;Ana Ferreira;M;1984-06-16;Florianópolis;SC;Sul;Pessoa Física;2024-07-27
+C0158;Sabrina Ferreira;M;1969-10-14;Curitiba;PR;Sul;Corporativo;2024-12-08
+C0159;Elisa Silva;F;2001-01-19;Fortaleza;CE;Nordeste;Pequena Empresa;2024-04-05
+C0160;Tiago Pereira;F;1970-04-15;Curitiba;PR;Sul;Pessoa Física;2024-06-16
+C0161;Sabrina Pereira;F;1986-06-16;Salvador;BA;Nordeste;Pessoa Física;2023-12-17
+C0162;Elisa Almeida;M;1973-08-22;Porto Alegre;RS;Sul;Pessoa Física;2024-06-20
+C0163;Henrique Lima;M;1997-04-26;Recife;PE;Nordeste;Pessoa Física;2025-04-19
+C0164;Diego Ferreira;F;1996-01-01;Belo Horizonte;MG;Sudeste;Pessoa Física;2025-02-09
+C0165;João Oliveira;F;1979-10-09;Manaus;AM;Norte;Pessoa Física;2024-01-20
+C0166;Natália Costa;M;1961-03-02;Recife;PE;Nordeste;Pessoa Física;2025-05-05
+C0167;Diego Souza;F;1972-06-16;São Paulo;SP;Sudeste;Pessoa Física;2025-06-10
+C0168;Elisa Silva;M;1995-10-13;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2024-06-13
+C0169;Natália Costa;F;1960-05-18;Belém;PA;Norte;Pessoa Física;2024-08-31
+C0170;Otávio Souza;F;1994-06-19;São Paulo;SP;Sudeste;Pessoa Física;2025-04-26
+C0171;Elisa Almeida;M;2001-06-15;Belém;PA;Norte;Pessoa Física;2024-08-16
+C0172;Natália Costa;M;1981-08-26;Salvador;BA;Nordeste;Pessoa Física;2023-07-26
+C0173;Rafael Almeida;M;2002-07-15;São Paulo;SP;Sudeste;Pessoa Física;2024-03-17
+C0174;Sabrina Santos;M;2002-09-11;Curitiba;PR;Sul;Pequena Empresa;2023-09-22
+C0175;Henrique Silva;M;1983-01-22;Manaus;AM;Norte;Pessoa Física;2024-04-24
+C0176;Paula Souza;M;1978-12-03;Curitiba;PR;Sul;Pessoa Física;2023-05-21
+C0177;Elisa Costa;F;1993-08-29;Goiânia;GO;Centro-Oeste;Pessoa Física;2024-09-15
+C0178;João Rocha;M;1979-03-19;São Paulo;SP;Sudeste;Pequena Empresa;2024-02-29
+C0179;Sabrina Lima;F;1962-11-04;Goiânia;GO;Centro-Oeste;Pequena Empresa;2025-03-09
+C0180;Ana Pereira;F;2001-05-27;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2024-03-14
+C0181;Diego Santos;M;1997-05-16;Salvador;BA;Nordeste;Pessoa Física;2025-02-14
+C0182;Vanessa Oliveira;M;1966-08-11;Rio de Janeiro;RJ;Sudeste;Pequena Empresa;2023-12-12
+C0183;Rafael Santos;F;1963-07-12;Fortaleza;CE;Nordeste;Pessoa Física;2024-08-20
+C0184;Marcos Santos;F;1962-06-20;São Paulo;SP;Sudeste;Pequena Empresa;2025-05-28
+C0185;Diego Costa;F;1969-01-08;Porto Alegre;RS;Sul;Pessoa Física;2025-04-17
+C0186;Elisa Silva;M;1975-07-03;Fortaleza;CE;Nordeste;Pequena Empresa;2025-03-06
+C0187;Tiago Pereira;F;1984-12-30;Fortaleza;CE;Nordeste;Pessoa Física;2023-06-20
+C0188;João Lima;M;1975-08-28;Manaus;AM;Norte;Pequena Empresa;2023-09-14
+C0189;Diego Costa;F;1981-09-07;Fortaleza;CE;Nordeste;Pessoa Física;2025-01-10
+C0190;Ana Costa;M;1983-07-02;Goiânia;GO;Centro-Oeste;Pessoa Física;2023-05-13
+C0191;Rafael Almeida;F;1979-08-11;Manaus;AM;Norte;Corporativo;2023-01-29
+C0192;Otávio Ferreira;M;1984-02-16;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2025-02-22
+C0193;Wagner Souza;F;1966-09-23;Porto Alegre;RS;Sul;Pessoa Física;2025-01-10
+C0194;Henrique Lima;M;1973-05-25;Manaus;AM;Norte;Pessoa Física;2024-09-17
+C0195;Diego Almeida;F;1995-07-29;Goiânia;GO;Centro-Oeste;Pessoa Física;2024-02-10
+C0196;Gabriela Almeida;M;2003-05-29;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-10-12
+C0197;Elisa Ferreira;M;1989-04-01;Manaus;AM;Norte;Pequena Empresa;2023-11-24
+C0198;Elisa Lima;M;1976-08-18;Belém;PA;Norte;Pessoa Física;2024-12-11
+C0199;João Ferreira;F;2002-05-01;São Paulo;SP;Sudeste;Pequena Empresa;2024-04-10
+C0200;Vanessa Lima;M;1968-01-08;Curitiba;PR;Sul;Pessoa Física;2023-04-07
+C0201;Tiago Pereira;F;1986-01-05;Porto Alegre;RS;Sul;Pessoa Física;2024-04-26
+C0202;Rafael Rocha;F;1999-12-05;Fortaleza;CE;Nordeste;Pessoa Física;2023-11-28
+C0203;Sabrina Souza;F;1977-04-15;Brasília;DF;Centro-Oeste;Pessoa Física;2025-05-15
+C0204;Marcos Almeida;F;1975-09-15;Fortaleza;CE;Nordeste;Pessoa Física;2025-01-05
+C0205;Diego Souza;F;1970-07-13;Porto Alegre;RS;Sul;Pessoa Física;2024-08-08
+C0206;Rafael Santos;M;1975-11-08;Salvador;BA;Nordeste;Pessoa Física;2023-10-09
+C0207;Isabela Souza;M;1994-06-17;Goiânia;GO;Centro-Oeste;Corporativo;2024-01-21
+C0208;Isabela Ferreira;F;1986-02-07;Recife;PE;Nordeste;Pequena Empresa;2024-12-06
+C0209;Tiago Santos;M;1974-11-24;Manaus;AM;Norte;Pessoa Física;2023-08-29
+C0210;Vanessa Santos;M;2004-04-22;Porto Alegre;RS;Sul;Pessoa Física;2024-08-22
+C0211;Diego Rocha;F;1989-07-13;Goiânia;GO;Centro-Oeste;Corporativo;2023-06-14
+C0212;Elisa Lima;F;1961-11-30;Belém;PA;Norte;Corporativo;2024-08-15
+C0213;Ana Ferreira;F;1964-10-14;Manaus;AM;Norte;Pessoa Física;2024-08-09
+C0214;Gabriela Almeida;M;1960-01-30;Recife;PE;Nordeste;Pessoa Física;2024-07-27
+C0215;Vanessa Silva;M;1988-02-08;Rio de Janeiro;RJ;Sudeste;Pequena Empresa;2023-03-04
+C0216;Henrique Ferreira;F;1965-12-04;Fortaleza;CE;Nordeste;Pessoa Física;2023-04-22
+C0217;Elisa Santos;F;1979-08-26;Brasília;DF;Centro-Oeste;Pessoa Física;2023-03-03
+C0218;Natália Almeida;M;2001-07-20;Belém;PA;Norte;Corporativo;2024-06-03
+C0219;Diego Rocha;M;1978-11-02;Fortaleza;CE;Nordeste;Pessoa Física;2023-04-24
+C0220;Diego Silva;M;1963-05-31;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2024-04-24
+C0221;Gabriela Ferreira;M;1993-05-13;São Paulo;SP;Sudeste;Pequena Empresa;2024-11-16
+C0222;Larissa Costa;M;1985-10-25;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-01-07
+C0223;Fábio Santos;F;1992-08-18;Salvador;BA;Nordeste;Pessoa Física;2023-04-09
+C0224;Wagner Santos;M;1977-03-27;Curitiba;PR;Sul;Pessoa Física;2024-06-13
+C0225;Fábio Costa;F;1980-05-28;Recife;PE;Nordeste;Pessoa Física;2023-01-10
+C0226;Paula Silva;F;1996-02-24;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2024-04-27
+C0227;Sabrina Lima;F;1972-04-09;Belo Horizonte;MG;Sudeste;Pessoa Física;2024-05-09
+C0228;Natália Almeida;M;1968-06-15;Fortaleza;CE;Nordeste;Pequena Empresa;2025-04-06
+C0229;Otávio Oliveira;M;1984-08-25;Recife;PE;Nordeste;Pequena Empresa;2023-04-17
+C0230;Marcos Pereira;F;1971-06-28;Florianópolis;SC;Sul;Pessoa Física;2024-01-10
+C0231;Rafael Silva;M;1973-08-29;Recife;PE;Nordeste;Pequena Empresa;2024-02-10
+C0232;Carla Almeida;M;1993-06-29;Porto Alegre;RS;Sul;Pessoa Física;2024-05-17
+C0233;Carla Rocha;F;2000-06-20;Brasília;DF;Centro-Oeste;Pessoa Física;2025-05-12
+C0234;Larissa Lima;F;1984-04-22;Porto Alegre;RS;Sul;Pessoa Física;2023-10-14
+C0235;Carla Ferreira;F;1984-03-26;São Paulo;SP;Sudeste;Pessoa Física;2024-02-27
+C0236;Henrique Lima;M;1976-03-14;Curitiba;PR;Sul;Pequena Empresa;2024-03-18
+C0237;Isabela Santos;F;1964-08-03;Porto Alegre;RS;Sul;Pessoa Física;2024-11-04
+C0238;João Silva;M;1978-09-15;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-03-22
+C0239;Paula Costa;F;1990-12-21;São Paulo;SP;Sudeste;Pessoa Física;2024-11-16
+C0240;Tiago Pereira;M;1970-06-23;Rio de Janeiro;RJ;Sudeste;Corporativo;2023-11-30
+C0241;Paula Oliveira;F;1961-11-22;Recife;PE;Nordeste;Pessoa Física;2024-08-10
+C0242;Sabrina Pereira;M;2003-06-24;Curitiba;PR;Sul;Pessoa Física;2024-04-14
+C0243;Rafael Santos;M;1990-11-18;Salvador;BA;Nordeste;Pessoa Física;2023-05-22
+C0244;Otávio Pereira;F;1976-02-14;Brasília;DF;Centro-Oeste;Pessoa Física;2023-09-09
+C0245;Isabela Costa;F;1981-08-13;Porto Alegre;RS;Sul;Pequena Empresa;2023-04-05
+C0246;Henrique Lima;M;1979-10-24;Recife;PE;Nordeste;Pessoa Física;2023-02-25
+C0247;Marcos Costa;F;1992-09-14;Fortaleza;CE;Nordeste;Corporativo;2025-03-10
+C0248;Fábio Souza;F;1995-02-15;Porto Alegre;RS;Sul;Corporativo;2024-09-02
+C0249;Isabela Ferreira;F;1992-01-07;Belém;PA;Norte;Pequena Empresa;2025-02-26
+C0250;Gabriela Ferreira;F;1962-12-30;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-05-07
+C0251;Ana Silva;M;1989-10-10;Belo Horizonte;MG;Sudeste;Pessoa Física;2023-08-01
+C0252;João Silva;M;1962-06-30;Fortaleza;CE;Nordeste;Pessoa Física;2023-12-06
+C0253;Otávio Rocha;F;1978-02-21;Belém;PA;Norte;Pessoa Física;2025-01-15
+C0254;Vanessa Oliveira;F;1996-03-31;Curitiba;PR;Sul;Pessoa Física;2023-11-06
+C0255;Gabriela Oliveira;F;1980-10-28;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2023-10-21
+C0256;Isabela Lima;F;1975-01-17;Recife;PE;Nordeste;Pequena Empresa;2024-04-19
+C0257;Ana Santos;F;1984-01-20;Brasília;DF;Centro-Oeste;Pessoa Física;2024-07-25
+C0258;Bruno Lima;M;1991-02-21;Recife;PE;Nordeste;Pessoa Física;2024-09-25
+C0259;Larissa Silva;F;1970-08-15;Curitiba;PR;Sul;Pessoa Física;2024-07-17
+C0260;Isabela Rocha;F;1965-08-14;Recife;PE;Nordeste;Pequena Empresa;2024-06-24
+C0261;Larissa Ferreira;F;1970-12-25;Belo Horizonte;MG;Sudeste;Pessoa Física;2024-01-14
+C0262;Paula Souza;M;1995-01-04;Rio de Janeiro;RJ;Sudeste;Pessoa Física;2024-08-09
+C0263;Isabela Pereira;F;1997-04-25;Rio de Janeiro;RJ;Sudeste;Pequena Empresa;2025-03-13
+C0264;Elisa Lima;F;1983-11-26;Curitiba;PR;Sul;Pessoa Física;2024-04-28
+C0265;Sabrina Oliveira;M;1968-02-08;Curitiba;PR;Sul;Pequena Empresa;2024-09-05
+C0266;Carla Pereira;M;1980-05-16;Porto Alegre;RS;Sul;Pessoa Física;2023-04-22
+C0267;Marcos Oliveira;F;1997-10-16;Manaus;AM;Norte;Pequena Empresa;2025-05-20
+C0268;Isabela Santos;F;1999-02-10;Fortaleza;CE;Nordeste;Corporativo;2024-08-27
+C0269;João Rocha;F;1963-03-24;Florianópolis;SC;Sul;Pequena Empresa;2023-12-23
+C0270;Sabrina Rocha;F;1999-09-13;Porto Alegre;RS;Sul;Pequena Empresa;2023-07-11
+C0271;Natália Rocha;F;1988-06-11;São Paulo;SP;Sudeste;Corporativo;2024-07-13
+C0272;Paula Lima;M;1989-02-07;Brasília;DF;Centro-Oeste;Pessoa Física;2025-03-12
+C0273;Sabrina Rocha;F;1995-03-12;São Paulo;SP;Sudeste;Corporativo;2023-04-12
+C0274;João Lima;F;1988-01-06;Recife;PE;Nordeste;Pessoa Física;2024-12-16
+C0275;Diego Rocha;M;1978-02-18;Florianópolis;SC;Sul;Pessoa Física;2023-02-10
+C0276;Isabela Ferreira;F;2003-03-12;Belém;PA;Norte;Pessoa Física;2025-04-02
+C0277;Diego Pereira;M;1963-05-02;Fortaleza;CE;Nordeste;Pessoa Física;2024-08-03
+C0278;Larissa Lima;F;1969-12-14;Salvador;BA;Nordeste;Pessoa Física;2023-03-29
+C0279;Bruno Santos;F;1994-04-04;Belém;PA;Norte;Pessoa Física;2024-11-03
+C0280;Carla Lima;F;1966-04-05;Salvador;BA;Nordeste;Pessoa Física;2024-01-08
+C0281;Diego Lima;M;2002-03-18;Curitiba;PR;Sul;Corporativo;2024-01-31
+C0282;Rafael Costa;F;1983-08-11;Salvador;BA;Nordeste;Pessoa Física;2024-10-25
+C0283;Henrique Silva;F;1985-06-16;Belo Horizonte;MG;Sudeste;Pequena Empresa;2025-05-15
+C0284;Paula Ferreira;M;1974-04-27;Fortaleza;CE;Nordeste;Pessoa Física;2025-04-29
+C0285;Gabriela Souza;F;1997-11-13;Brasília;DF;Centro-Oeste;Pessoa Física;2023-05-28
+C0286;Carla Ferreira;M;1991-12-22;Curitiba;PR;Sul;Corporativo;2023-07-25
+C0287;Fábio Pereira;F;1989-11-19;São Paulo;SP;Sudeste;Pessoa Física;2024-08-08
+C0288;Isabela Rocha;M;1982-11-25;Salvador;BA;Nordeste;Pessoa Física;2025-01-16
+C0289;Vanessa Santos;M;1962-10-28;Recife;PE;Nordeste;Pessoa Física;2025-01-04
+C0290;Otávio Costa;F;1964-06-11;Goiânia;GO;Centro-Oeste;Corporativo;2024-02-11
+C0291;Natália Lima;M;1967-03-28;São Paulo;SP;Sudeste;Pequena Empresa;2023-12-14
+C0292;Fábio Ferreira;M;1981-09-07;São Paulo;SP;Sudeste;Pessoa Física;2023-06-20
+C0293;Fábio Costa;F;1998-06-07;Goiânia;GO;Centro-Oeste;Pequena Empresa;2024-05-16
+C0294;Paula Souza;F;1961-07-12;Recife;PE;Nordeste;Pessoa Física;2025-03-29
+C0295;Isabela Lima;M;1992-09-06;Fortaleza;CE;Nordeste;Corporativo;2025-04-20
+C0296;Diego Santos;M;1975-04-17;Goiânia;GO;Centro-Oeste;Pessoa Física;2024-12-31
+C0297;Carla Pereira;F;1992-06-12;Salvador;BA;Nordeste;Pequena Empresa;2023-05-03
+C0298;Vanessa Silva;F;1974-04-29;Florianópolis;SC;Sul;Pequena Empresa;2023-04-29
+C0299;Vanessa Almeida;M;1975-01-20;São Paulo;SP;Sudeste;Pessoa Física;2023-08-06
+C0300;Larissa Santos;F;1965-11-27;Curitiba;PR;Sul;Pessoa Física;2025-06-15

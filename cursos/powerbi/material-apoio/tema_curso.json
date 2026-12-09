@@ -1,0 +1,27 @@
+{
+  "name": "Tema Curso Power BI",
+  "dataColors": ["#1F4E78", "#2E86C1", "#F39C12", "#27AE60", "#8E44AD", "#C0392B", "#16A085", "#7F8C8D"],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#1F4E78",
+  "good": "#27AE60",
+  "neutral": "#F39C12",
+  "bad": "#C0392B",
+  "maximum": "#1F4E78",
+  "center": "#F2F2F2",
+  "minimum": "#DCE6F1",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F4E78"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1F4E78"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#595959"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#252423"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "border": [{"show": false}],
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+      "dropShadow": [{"show": true, "preset": "BottomRight"}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F4F6F9"}}, "transparency": 0}]}}
+  }
+}

@@ -1,0 +1,416 @@
+﻿data venda;produto;qtd;valor;vendedor/canal
+2024-01-01;Carregador turbo;5;R$ 79,00;Fábio Almeida - Loja física
+01-01-2024;Capa de celular;1;R$ 39,00;Ana Souza - Loja física
+01-01-2024;  Teclado mecânico ;1;R$ 299,00;Elisa Santos - Marketplace
+01-01-2024;impressora multifuncional;1;R$ 849,00;Bruno Lima - E-commerce
+2024-01-01;Cadeira gamer;1;R$ 899,00;Diego Costa - Loja física
+2024-01-01;Webcam Full HD;;R$ 229,00;Ana Souza - Marketplace
+01-01-2024;Carregador turbo;1;R$ 79,00;Fábio Almeida - Loja física
+01/01/2024;Capa de celular;1;R$ 39,00;Ana Souza - E-commerce
+01-01-2024;Carregador turbo;5;R$ 79,00;Elisa Santos - Marketplace
+2024-01-01;Capa de celular;1;R$ 39,00;Diego Costa - Loja física
+01-01-2024;Capa de celular;2;R$ 39,00;Bruno Lima - Loja física
+02/01/2024;Capa de celular;5;R$ 39,00;Elisa Santos - E-commerce
+02-01-2024;CARREGADOR TURBO;1;R$ 79,00;Diego Costa - E-commerce
+02/01/2024;Headset;3;R$ 199,00;Bruno Lima - E-commerce
+2024-01-02;Fone in-ear;2;R$ 119,00;Diego Costa - Loja física
+02-01-2024;Caixa de som Bluetooth;1;R$ 259,00;Fábio Almeida - E-commerce
+02-01-2024;Teclado mecânico;2;R$ 299,00;Elisa Santos - Loja física
+02-01-2024;Capa de celular;1;R$ 39,00;Diego Costa - Marketplace
+03/01/2024;HEADSET;1;R$ 199,00;Ana Souza - E-commerce
+03-01-2024;smartphone;4;R$ 1.899,00;Elisa Santos - Loja física
+2024-01-03;Capa de celular;1;R$ 39,00;Bruno Lima - Loja física
+03/01/2024;Headset;1;R$ 199,00;Fábio Almeida - E-commerce
+2024-01-03;Smartphone;1;R$ 1.899,00;Ana Souza - Marketplace
+03/01/2024;Webcam Full HD;4;R$ 229,00;Carla Rocha - E-commerce
+03/01/2024;Cadeira gamer;4;R$ 899,00;Bruno Lima - E-commerce
+03-01-2024;webcam full hd;1;R$ 229,00;Bruno Lima - Marketplace
+2024-01-03;mesa para escritório;2;R$ 649,00;Diego Costa - Loja física
+2024-01-03;Mouse sem fio;1;R$ 89,00;Fábio Almeida - Loja física
+03/01/2024;Capa de celular;1;R$ 39,00;Elisa Santos - Marketplace
+2024-01-04;Mesa para escritório;2;R$ 649,00;Bruno Lima - E-commerce
+2024-01-04;Caixa de som Bluetooth;4;R$ 259,00;Fábio Almeida - Loja física
+04/01/2024;Fone in-ear;1;R$ 119,00;Fábio Almeida - E-commerce
+04-01-2024;Caixa de som Bluetooth;2;R$ 259,00;Elisa Santos - Loja física
+04-01-2024;  Capa de celular ;1;R$ 39,00;Diego Costa - Marketplace
+04/01/2024;Mouse sem fio;2;R$ 89,00;Elisa Santos - Loja física
+2024-01-04;Carregador turbo;2;R$ 79,00;Carla Rocha - E-commerce
+04/01/2024;Impressora multifuncional;4;R$ 849,00;Elisa Santos - E-commerce
+2024-01-05;Impressora multifuncional;3;R$ 849,00;Bruno Lima - E-commerce
+05-01-2024;Mesa para escritório;1;R$ 649,00;Ana Souza - E-commerce
+05/01/2024;Mouse sem fio;3;R$ 89,00;Bruno Lima - Marketplace
+2024-01-05;Smartphone;1;R$ 1.899,00;Bruno Lima - Loja física
+05/01/2024;TECLADO MECÂNICO;1;R$ 299,00;Diego Costa - E-commerce
+2024-01-05;"monitor 24""";1;R$ 999,00;Ana Souza - Marketplace
+05/01/2024;Capa de celular;1;R$ 39,00;Diego Costa - E-commerce
+05-01-2024;Webcam Full HD;1;R$ 229,00;Diego Costa - E-commerce
+05-01-2024;Headset;2;R$ 199,00;Bruno Lima - Loja física
+2024-01-05;mesa para escritório;1;R$ 649,00;Fábio Almeida - Marketplace
+06/01/2024;"Notebook 14""";1;R$ 3.499,00;Diego Costa - E-commerce
+2024-01-06;"Notebook 14""";3;R$ 3.499,00;Diego Costa - E-commerce
+06/01/2024;Teclado mecânico;3;R$ 299,00;Elisa Santos - Loja física
+06-01-2024;Fone in-ear;1;R$ 119,00;Carla Rocha - Loja física
+2024-01-06;Smartphone;1;R$ 1.899,00;Diego Costa - Marketplace
+06/01/2024;Mesa para escritório;4;R$ 649,00;Diego Costa - Loja física
+06/01/2024;Fone in-ear;2;R$ 119,00;Fábio Almeida - Loja física
+06-01-2024;Headset;2;R$ 199,00;Carla Rocha - Loja física
+2024-01-07;Headset;2;R$ 199,00;Elisa Santos - Marketplace
+07-01-2024;Caixa de som Bluetooth;1;R$ 259,00;Ana Souza - Loja física
+08/01/2024;Smartwatch;1;R$ 599,00;Diego Costa - Loja física
+08-01-2024;Fone in-ear;1;R$ 119,00;Diego Costa - E-commerce
+2024-01-08;  Headset ;1;R$ 199,00;Fábio Almeida - E-commerce
+08/01/2024;Mesa para escritório;1;R$ 649,00;Carla Rocha - Marketplace
+08-01-2024;SMARTPHONE;1;R$ 1.899,00;Diego Costa - Marketplace
+09/01/2024;Fone in-ear;1;R$ 119,00;Ana Souza - Loja física
+09/01/2024;Teclado mecânico;1;R$ 299,00;Bruno Lima - Loja física
+2024-01-09;Caixa de som Bluetooth;2;R$ 259,00;Fábio Almeida - E-commerce
+09/01/2024;"Monitor 24""";;R$ 999,00;Elisa Santos - E-commerce
+09-01-2024;"Monitor 24""";1;R$ 999,00;Ana Souza - Loja física
+09-01-2024;Mouse sem fio;3;R$ 89,00;Fábio Almeida - Loja física
+2024-01-10;"Notebook 14""";1;R$ 3.499,00;Ana Souza - Loja física
+10/01/2024;cadeira gamer;2;R$ 899,00;Fábio Almeida - Marketplace
+10/01/2024;Carregador turbo;2;R$ 79,00;Bruno Lima - E-commerce
+2024-01-10;CAPA DE CELULAR;2;R$ 39,00;Ana Souza - Marketplace
+10/01/2024;Caixa de som Bluetooth;2;R$ 259,00;Elisa Santos - E-commerce
+10/01/2024;webcam full hd;1;R$ 229,00;Elisa Santos - Loja física
+10-01-2024;HEADSET;;R$ 199,00;Carla Rocha - Loja física
+2024-01-10;Fone in-ear;2;R$ 119,00;Elisa Santos - E-commerce
+10-01-2024;Caixa de som Bluetooth;1;R$ 259,00;Carla Rocha - Loja física
+11/01/2024;Carregador turbo;1;R$ 79,00;Elisa Santos - Loja física
+2024-01-11;Fone in-ear;1;R$ 119,00;Ana Souza - Marketplace
+11-01-2024;Capa de celular;5;R$ 39,00;Fábio Almeida - Loja física
+11-01-2024;Mouse sem fio;4;R$ 89,00;Carla Rocha - Loja física
+11-01-2024;Capa de celular;3;R$ 39,00;Fábio Almeida - Loja física
+11/01/2024;Capa de celular;2;R$ 39,00;Carla Rocha - E-commerce
+2024-01-11;Webcam Full HD;1;R$ 229,00;Fábio Almeida - Marketplace
+11-01-2024;Headset;1;R$ 199,00;Ana Souza - Marketplace
+12-01-2024;"Monitor 24""";1;R$ 999,00;Fábio Almeida - Loja física
+2024-01-12;Teclado mecânico;;R$ 299,00;Fábio Almeida - E-commerce
+12-01-2024;  Mouse sem fio ;1;R$ 89,00;Carla Rocha - E-commerce
+2024-01-12;Carregador turbo;1;R$ 79,00;Fábio Almeida - E-commerce
+12-01-2024;Headset;1;R$ 199,00;Ana Souza - E-commerce
+2024-01-12;Smartwatch;5;R$ 599,00;Bruno Lima - E-commerce
+2024-01-13;Mouse sem fio;1;R$ 89,00;Diego Costa - E-commerce
+13/01/2024;Capa de celular;1;R$ 39,00;Bruno Lima - E-commerce
+13/01/2024;Mouse sem fio;5;R$ 89,00;Carla Rocha - E-commerce
+13-01-2024;Teclado mecânico;4;R$ 299,00;Diego Costa - E-commerce
+2024-01-13;Caixa de som Bluetooth;4;R$ 259,00;Bruno Lima - E-commerce
+2024-01-13;Smartphone;1;R$ 1.899,00;Elisa Santos - E-commerce
+13-01-2024;  Carregador turbo ;1;R$ 79,00;Bruno Lima - Loja física
+13-01-2024;  Capa de celular ;1;R$ 39,00;Fábio Almeida - Marketplace
+14-01-2024;Mouse sem fio;1;R$ 89,00;Fábio Almeida - E-commerce
+14/01/2024;Smartphone;1;R$ 1.899,00;Elisa Santos - Marketplace
+2024-01-14;Mouse sem fio;3;R$ 89,00;Elisa Santos - E-commerce
+2024-01-14;Impressora multifuncional;3;R$ 849,00;Ana Souza - E-commerce
+14/01/2024;Smartwatch;1;R$ 599,00;Diego Costa - Marketplace
+14/01/2024;Carregador turbo;1;R$ 79,00;Diego Costa - Loja física
+14/01/2024;Smartphone;1;R$ 1.899,00;Ana Souza - Marketplace
+15-01-2024;Capa de celular;1;R$ 39,00;Ana Souza - Loja física
+15-01-2024;Capa de celular;1;R$ 39,00;Ana Souza - Marketplace
+15/01/2024;Carregador turbo;1;R$ 79,00;Diego Costa - Loja física
+15-01-2024;Teclado mecânico;5;R$ 299,00;Bruno Lima - Loja física
+16-01-2024;Headset;1;R$ 199,00;Bruno Lima - E-commerce
+16/01/2024;Fone in-ear;2;R$ 119,00;Carla Rocha - Marketplace
+2024-01-16;Teclado mecânico;1;R$ 299,00;Elisa Santos - Loja física
+16/01/2024;Teclado mecânico;1;R$ 299,00;Fábio Almeida - E-commerce
+16-01-2024;Mouse sem fio;1;R$ 89,00;Elisa Santos - Loja física
+16/01/2024;  Caixa de som Bluetooth ;1;R$ 259,00;Bruno Lima - E-commerce
+2024-01-16;Capa de celular;1;R$ 39,00;Diego Costa - E-commerce
+16-01-2024;Carregador turbo;2;R$ 79,00;Diego Costa - Marketplace
+16-01-2024;Fone in-ear;2;R$ 119,00;Diego Costa - E-commerce
+16/01/2024;Mesa para escritório;1;R$ 649,00;Fábio Almeida - E-commerce
+16-01-2024;Smartwatch;1;R$ 599,00;Bruno Lima - Loja física
+16/01/2024;Carregador turbo;1;R$ 79,00;Bruno Lima - E-commerce
+17/01/2024;Capa de celular;2;R$ 39,00;Fábio Almeida - E-commerce
+17-01-2024;MOUSE SEM FIO;1;R$ 89,00;Carla Rocha - Loja física
+17-01-2024;  Mouse sem fio ;2;R$ 89,00;Elisa Santos - E-commerce
+17/01/2024;smartphone;3;R$ 1.899,00;Bruno Lima - E-commerce
+17/01/2024;Fone in-ear;2;R$ 119,00;Bruno Lima - Marketplace
+18/01/2024;Fone in-ear;2;R$ 119,00;Carla Rocha - Loja física
+2024-01-18;Smartwatch;1;R$ 599,00;Bruno Lima - Loja física
+18-01-2024;Carregador turbo;2;R$ 79,00;Elisa Santos - E-commerce
+18-01-2024;Carregador turbo;2;R$ 79,00;Bruno Lima - E-commerce
+2024-01-19;Carregador turbo;2;R$ 79,00;Ana Souza - Loja física
+19/01/2024;Smartphone;2;R$ 1.899,00;Fábio Almeida - E-commerce
+19/01/2024;Capa de celular;4;R$ 39,00;Fábio Almeida - E-commerce
+19-01-2024;Mouse sem fio;3;R$ 89,00;Bruno Lima - E-commerce
+19-01-2024;  Teclado mecânico ;2;R$ 299,00;Diego Costa - E-commerce
+2024-01-20;Carregador turbo;1;R$ 79,00;Elisa Santos - Loja física
+2024-01-20;Capa de celular;1;R$ 39,00;Ana Souza - E-commerce
+20-01-2024;Mouse sem fio;2;R$ 89,00;Ana Souza - Loja física
+2024-01-20;Caixa de som Bluetooth;3;R$ 259,00;Diego Costa - Loja física
+20-01-2024;Teclado mecânico;1;R$ 299,00;Ana Souza - Loja física
+20-01-2024;Headset;2;R$ 199,00;Fábio Almeida - Loja física
+2024-01-20;"  Monitor 24"" ";1;R$ 999,00;Fábio Almeida - Marketplace
+2024-01-20;Impressora multifuncional;3;R$ 849,00;Fábio Almeida - Loja física
+20-01-2024;teclado mecânico;1;R$ 299,00;Elisa Santos - E-commerce
+2024-01-21;Cadeira gamer;2;R$ 899,00;Carla Rocha - E-commerce
+21/01/2024;Mouse sem fio;4;R$ 89,00;Bruno Lima - Marketplace
+2024-01-21;carregador turbo;2;R$ 79,00;Fábio Almeida - Loja física
+2024-01-21;"Notebook 14""";1;R$ 3.499,00;Bruno Lima - Loja física
+2024-01-21;Mesa para escritório;1;R$ 649,00;Ana Souza - Loja física
+21/01/2024;Impressora multifuncional;1;R$ 849,00;Ana Souza - E-commerce
+2024-01-21;Impressora multifuncional;1;R$ 849,00;Fábio Almeida - Loja física
+21/01/2024;Mouse sem fio;1;R$ 89,00;Bruno Lima - Loja física
+21-01-2024;Smartphone;3;R$ 1.899,00;Diego Costa - Loja física
+21/01/2024;Mouse sem fio;1;R$ 89,00;Carla Rocha - E-commerce
+2024-01-21;Caixa de som Bluetooth;1;R$ 259,00;Ana Souza - Marketplace
+21/01/2024;Carregador turbo;1;R$ 79,00;Bruno Lima - Loja física
+22/01/2024;WEBCAM FULL HD;1;R$ 229,00;Bruno Lima - Loja física
+22/01/2024;Smartwatch;1;R$ 599,00;Ana Souza - Marketplace
+22-01-2024;Caixa de som Bluetooth;3;R$ 259,00;Fábio Almeida - E-commerce
+22-01-2024;Mouse sem fio;2;R$ 89,00;Ana Souza - Loja física
+2024-01-22;fone in-ear;2;R$ 119,00;Diego Costa - Loja física
+2024-01-22;Webcam Full HD;1;R$ 229,00;Carla Rocha - Loja física
+2024-01-22;Carregador turbo;1;R$ 79,00;Ana Souza - Loja física
+22/01/2024;Capa de celular;1;R$ 39,00;Ana Souza - E-commerce
+2024-01-23;Teclado mecânico;1;R$ 299,00;Elisa Santos - Marketplace
+23/01/2024;Smartwatch;4;R$ 599,00;Fábio Almeida - Loja física
+23-01-2024;Capa de celular;1;R$ 39,00;Diego Costa - E-commerce
+24-01-2024;SMARTPHONE;1;R$ 1.899,00;Fábio Almeida - E-commerce
+24/01/2024;Mesa para escritório;1;R$ 649,00;Elisa Santos - Loja física
+2024-01-24;"Notebook 14""";2;R$ 3.499,00;Elisa Santos - Loja física
+24-01-2024;Mouse sem fio;1;R$ 89,00;Elisa Santos - Loja física
+24-01-2024;Capa de celular;2;R$ 39,00;Carla Rocha - E-commerce
+24/01/2024;Headset;4;R$ 199,00;Fábio Almeida - E-commerce
+24/01/2024;  Webcam Full HD ;1;R$ 229,00;Ana Souza - E-commerce
+25-01-2024;Mouse sem fio;3;R$ 89,00;Carla Rocha - E-commerce
+2024-01-25;headset;1;R$ 199,00;Diego Costa - E-commerce
+26-01-2024;CARREGADOR TURBO;3;R$ 79,00;Carla Rocha - E-commerce
+26-01-2024;CARREGADOR TURBO;1;R$ 79,00;Elisa Santos - Loja física
+2024-01-26;Headset;2;R$ 199,00;Diego Costa - Loja física
+2024-01-26;Capa de celular;2;R$ 39,00;Diego Costa - Loja física
+2024-01-26;Cadeira gamer;1;R$ 899,00;Ana Souza - Loja física
+27/01/2024;Carregador turbo;1;R$ 79,00;Diego Costa - Marketplace
+2024-01-27;Impressora multifuncional;2;R$ 849,00;Fábio Almeida - E-commerce
+2024-01-27;Headset;1;R$ 199,00;Ana Souza - Loja física
+28/01/2024;Impressora multifuncional;1;R$ 849,00;Bruno Lima - Loja física
+28-01-2024;carregador turbo;1;R$ 79,00;Bruno Lima - Loja física
+28-01-2024;Fone in-ear;2;R$ 119,00;Bruno Lima - Loja física
+2024-01-28;Caixa de som Bluetooth;1;R$ 259,00;Elisa Santos - E-commerce
+28-01-2024;  Capa de celular ;;R$ 39,00;Bruno Lima - Loja física
+29/01/2024;Teclado mecânico;1;R$ 299,00;Diego Costa - Marketplace
+29/01/2024;Fone in-ear;1;R$ 119,00;Fábio Almeida - E-commerce
+29-01-2024;CAPA DE CELULAR;;R$ 39,00;Bruno Lima - Loja física
+29-01-2024;Teclado mecânico;1;R$ 299,00;Elisa Santos - Marketplace
+29-01-2024;Caixa de som Bluetooth;2;R$ 259,00;Fábio Almeida - E-commerce
+30/01/2024;Teclado mecânico;1;R$ 299,00;Ana Souza - E-commerce
+30/01/2024;Smartwatch;;R$ 599,00;Fábio Almeida - Loja física
+30/01/2024;Teclado mecânico;1;R$ 299,00;Bruno Lima - Loja física
+30/01/2024;Carregador turbo;3;R$ 79,00;Fábio Almeida - Loja física
+30/01/2024;Smartwatch;2;R$ 599,00;Ana Souza - E-commerce
+30/01/2024;"Notebook 14""";5;R$ 3.499,00;Fábio Almeida - Marketplace
+30/01/2024;Carregador turbo;1;R$ 79,00;Elisa Santos - Loja física
+31/01/2024;Webcam Full HD;3;R$ 229,00;Ana Souza - Loja física
+31/01/2024;Capa de celular;3;R$ 39,00;Fábio Almeida - E-commerce
+31/01/2024;Teclado mecânico;2;R$ 299,00;Diego Costa - Loja física
+31/01/2024;"Notebook 14""";2;R$ 3.499,00;Diego Costa - E-commerce
+31/01/2024;"MONITOR 24""";1;R$ 999,00;Elisa Santos - Loja física
+31/01/2024;"Monitor 24""";1;R$ 999,00;Bruno Lima - Marketplace
+31/01/2024;headset;1;R$ 199,00;Elisa Santos - E-commerce
+2024-02-01;Mouse sem fio;1;R$ 89,00;Carla Rocha - Marketplace
+2024-02-01;Headset;2;R$ 199,00;Elisa Santos - E-commerce
+01-02-2024;Smartwatch;4;R$ 599,00;Diego Costa - E-commerce
+01-02-2024;Caixa de som Bluetooth;1;R$ 259,00;Bruno Lima - E-commerce
+01-02-2024;impressora multifuncional;1;R$ 849,00;Carla Rocha - Loja física
+02-02-2024;Carregador turbo;2;R$ 79,00;Bruno Lima - Loja física
+02/02/2024;Cadeira gamer;1;R$ 899,00;Bruno Lima - E-commerce
+02-02-2024;Caixa de som Bluetooth;1;R$ 259,00;Carla Rocha - Loja física
+2024-02-02;Teclado mecânico;1;R$ 299,00;Carla Rocha - E-commerce
+02/02/2024;Mesa para escritório;1;R$ 649,00;Ana Souza - Marketplace
+03-02-2024;  Carregador turbo ;2;R$ 79,00;Ana Souza - Marketplace
+03-02-2024;Capa de celular;1;R$ 39,00;Fábio Almeida - E-commerce
+2024-02-03;Headset;4;R$ 199,00;Carla Rocha - E-commerce
+2024-02-03;Caixa de som Bluetooth;5;R$ 259,00;Ana Souza - Loja física
+2024-02-03;Webcam Full HD;1;R$ 229,00;Bruno Lima - Loja física
+2024-02-03;Cadeira gamer;1;R$ 899,00;Diego Costa - Marketplace
+03-02-2024;Mouse sem fio;3;R$ 89,00;Ana Souza - Marketplace
+04-02-2024;Smartphone;3;R$ 1.899,00;Carla Rocha - E-commerce
+04-02-2024;mesa para escritório;3;R$ 649,00;Diego Costa - E-commerce
+04/02/2024;Carregador turbo;3;R$ 79,00;Ana Souza - Marketplace
+04-02-2024;Teclado mecânico;1;R$ 299,00;Bruno Lima - Marketplace
+04-02-2024;Carregador turbo;3;R$ 79,00;Carla Rocha - Loja física
+05/02/2024;"Monitor 24""";1;R$ 999,00;Ana Souza - Loja física
+05/02/2024;Fone in-ear;5;R$ 119,00;Bruno Lima - Loja física
+05/02/2024;Mouse sem fio;2;R$ 89,00;Carla Rocha - Loja física
+05/02/2024;Fone in-ear;3;R$ 119,00;Ana Souza - Loja física
+2024-02-05;Capa de celular;1;R$ 39,00;Fábio Almeida - Loja física
+05/02/2024;Cadeira gamer;2;R$ 899,00;Bruno Lima - Loja física
+05/02/2024;Fone in-ear;2;R$ 119,00;Ana Souza - E-commerce
+05/02/2024;  Smartwatch ;2;R$ 599,00;Carla Rocha - E-commerce
+2024-02-06;Fone in-ear;1;R$ 119,00;Elisa Santos - Loja física
+06-02-2024;Mouse sem fio;2;R$ 89,00;Bruno Lima - Loja física
+06-02-2024;capa de celular;2;R$ 39,00;Ana Souza - E-commerce
+06/02/2024;Capa de celular;1;R$ 39,00;Fábio Almeida - Marketplace
+06/02/2024;Fone in-ear;2;R$ 119,00;Carla Rocha - E-commerce
+2024-02-06;Mouse sem fio;2;R$ 89,00;Carla Rocha - E-commerce
+06-02-2024;CAPA DE CELULAR;1;R$ 39,00;Diego Costa - E-commerce
+06/02/2024;Capa de celular;2;R$ 39,00;Bruno Lima - Marketplace
+2024-02-07;FONE IN-EAR;1;R$ 119,00;Bruno Lima - Marketplace
+07-02-2024;Fone in-ear;2;R$ 119,00;Elisa Santos - E-commerce
+07/02/2024;Impressora multifuncional;1;R$ 849,00;Elisa Santos - E-commerce
+07/02/2024;CARREGADOR TURBO;1;R$ 79,00;Carla Rocha - Marketplace
+07-02-2024;"Monitor 24""";1;R$ 999,00;Elisa Santos - Marketplace
+07/02/2024;CAPA DE CELULAR;2;R$ 39,00;Bruno Lima - Loja física
+2024-02-07;  Teclado mecânico ;1;R$ 299,00;Elisa Santos - E-commerce
+2024-02-07;Mouse sem fio;2;R$ 89,00;Fábio Almeida - Loja física
+07-02-2024;smartphone;1;R$ 1.899,00;Bruno Lima - E-commerce
+2024-02-07;Carregador turbo;1;R$ 79,00;Elisa Santos - Marketplace
+2024-02-08;"MONITOR 24""";2;R$ 999,00;Carla Rocha - E-commerce
+08-02-2024;Carregador turbo;;R$ 79,00;Diego Costa - Loja física
+08/02/2024;Caixa de som Bluetooth;1;R$ 259,00;Diego Costa - Loja física
+08-02-2024;  Carregador turbo ;1;R$ 79,00;Carla Rocha - Marketplace
+08-02-2024;Capa de celular;3;R$ 39,00;Carla Rocha - E-commerce
+2024-02-08;Webcam Full HD;1;R$ 229,00;Bruno Lima - Marketplace
+2024-02-08;  Smartwatch ;1;R$ 599,00;Fábio Almeida - E-commerce
+09-02-2024;Fone in-ear;3;R$ 119,00;Ana Souza - E-commerce
+09-02-2024;  Teclado mecânico ;1;R$ 299,00;Elisa Santos - Loja física
+09-02-2024;"Monitor 24""";3;R$ 999,00;Bruno Lima - Loja física
+09-02-2024;"Notebook 14""";1;R$ 3.499,00;Ana Souza - E-commerce
+09/02/2024;carregador turbo;2;R$ 79,00;Ana Souza - Marketplace
+09-02-2024;Capa de celular;1;R$ 39,00;Elisa Santos - E-commerce
+09-02-2024;Headset;1;R$ 199,00;Carla Rocha - E-commerce
+2024-02-09;"Notebook 14""";2;R$ 3.499,00;Elisa Santos - Loja física
+09-02-2024;Caixa de som Bluetooth;1;R$ 259,00;Elisa Santos - E-commerce
+2024-02-09;Capa de celular;1;R$ 39,00;Carla Rocha - Marketplace
+2024-02-10;Impressora multifuncional;1;R$ 849,00;Elisa Santos - E-commerce
+2024-02-10;Mouse sem fio;1;R$ 89,00;Bruno Lima - Loja física
+10/02/2024;Teclado mecânico;1;R$ 299,00;Elisa Santos - Loja física
+10/02/2024;Carregador turbo;1;R$ 79,00;Bruno Lima - Marketplace
+10/02/2024;Smartwatch;1;R$ 599,00;Fábio Almeida - Loja física
+2024-02-10;Capa de celular;1;R$ 39,00;Fábio Almeida - E-commerce
+10-02-2024;caixa de som bluetooth;1;R$ 259,00;Diego Costa - Loja física
+11/02/2024;Mouse sem fio;1;R$ 89,00;Fábio Almeida - Loja física
+11/02/2024;"Monitor 24""";1;R$ 999,00;Bruno Lima - Loja física
+2024-02-11;Smartphone;3;R$ 1.899,00;Diego Costa - Loja física
+2024-02-11;Capa de celular;1;R$ 39,00;Bruno Lima - Loja física
+11/02/2024;Headset;3;R$ 199,00;Bruno Lima - E-commerce
+11-02-2024;Mouse sem fio;2;R$ 89,00;Bruno Lima - E-commerce
+11-02-2024;SMARTPHONE;2;R$ 1.899,00;Elisa Santos - E-commerce
+11-02-2024;Headset;2;R$ 199,00;Diego Costa - E-commerce
+11/02/2024;Teclado mecânico;5;R$ 299,00;Elisa Santos - Loja física
+11-02-2024;Fone in-ear;1;R$ 119,00;Ana Souza - Loja física
+2024-02-12;FONE IN-EAR;1;R$ 119,00;Bruno Lima - E-commerce
+12/02/2024;mouse sem fio;2;R$ 89,00;Bruno Lima - E-commerce
+2024-02-12;CAPA DE CELULAR;1;R$ 39,00;Elisa Santos - E-commerce
+12/02/2024;  Carregador turbo ;2;R$ 79,00;Bruno Lima - E-commerce
+12/02/2024;Webcam Full HD;1;R$ 229,00;Ana Souza - Loja física
+12/02/2024;Carregador turbo;2;R$ 79,00;Ana Souza - Marketplace
+13-02-2024;Capa de celular;1;R$ 39,00;Ana Souza - Marketplace
+13-02-2024;Capa de celular;1;R$ 39,00;Carla Rocha - Loja física
+2024-02-13;Teclado mecânico;1;R$ 299,00;Elisa Santos - Marketplace
+13/02/2024;Impressora multifuncional;1;R$ 849,00;Diego Costa - E-commerce
+13/02/2024;  Capa de celular ;1;R$ 39,00;Bruno Lima - Marketplace
+13/02/2024;Carregador turbo;1;R$ 79,00;Diego Costa - E-commerce
+13/02/2024;Caixa de som Bluetooth;2;R$ 259,00;Elisa Santos - E-commerce
+13/02/2024;Capa de celular;1;R$ 39,00;Ana Souza - E-commerce
+13-02-2024;  Fone in-ear ;1;R$ 119,00;Diego Costa - E-commerce
+2024-02-14;Webcam Full HD;;R$ 229,00;Ana Souza - E-commerce
+14/02/2024;Headset;1;R$ 199,00;Elisa Santos - E-commerce
+14-02-2024;Smartwatch;1;R$ 599,00;Ana Souza - Loja física
+2024-02-14;Smartwatch;2;R$ 599,00;Bruno Lima - E-commerce
+14-02-2024;Mouse sem fio;2;R$ 89,00;Ana Souza - E-commerce
+14/02/2024;"  Notebook 14"" ";1;R$ 3.499,00;Carla Rocha - E-commerce
+14-02-2024;Headset;1;R$ 199,00;Carla Rocha - Loja física
+14/02/2024;Fone in-ear;2;R$ 119,00;Bruno Lima - Marketplace
+2024-02-14;Webcam Full HD;3;R$ 229,00;Fábio Almeida - Loja física
+14-02-2024;Mouse sem fio;1;R$ 89,00;Elisa Santos - E-commerce
+14/02/2024;Webcam Full HD;2;R$ 229,00;Bruno Lima - E-commerce
+2024-02-15;Mouse sem fio;2;R$ 89,00;Ana Souza - Marketplace
+15/02/2024;Capa de celular;3;R$ 39,00;Diego Costa - E-commerce
+2024-02-15;Mouse sem fio;1;R$ 89,00;Bruno Lima - Loja física
+2024-02-15;Teclado mecânico;5;R$ 299,00;Fábio Almeida - Loja física
+15/02/2024;Capa de celular;1;R$ 39,00;Elisa Santos - E-commerce
+16/02/2024;Webcam Full HD;1;R$ 229,00;Ana Souza - Loja física
+2024-02-16;Smartphone;1;R$ 1.899,00;Diego Costa - E-commerce
+16/02/2024;Fone in-ear;1;R$ 119,00;Fábio Almeida - E-commerce
+2024-02-16;  Mouse sem fio ;;R$ 89,00;Bruno Lima - Marketplace
+16/02/2024;Webcam Full HD;1;R$ 229,00;Elisa Santos - Marketplace
+16/02/2024;Mouse sem fio;1;R$ 89,00;Fábio Almeida - Loja física
+2024-02-16;Capa de celular;1;R$ 39,00;Fábio Almeida - Loja física
+17-02-2024;CARREGADOR TURBO;1;R$ 79,00;Diego Costa - Loja física
+2024-02-17;Teclado mecânico;2;R$ 299,00;Bruno Lima - Loja física
+17/02/2024;Smartphone;1;R$ 1.899,00;Elisa Santos - E-commerce
+2024-02-17;Mouse sem fio;;R$ 89,00;Elisa Santos - Loja física
+2024-02-17;Cadeira gamer;2;R$ 899,00;Carla Rocha - E-commerce
+18/02/2024;Fone in-ear;1;R$ 119,00;Diego Costa - Loja física
+18/02/2024;Carregador turbo;1;R$ 79,00;Fábio Almeida - E-commerce
+18/02/2024;Mouse sem fio;1;R$ 89,00;Ana Souza - E-commerce
+2024-02-18;caixa de som bluetooth;1;R$ 259,00;Elisa Santos - E-commerce
+2024-02-18;Carregador turbo;1;R$ 79,00;Carla Rocha - Marketplace
+18-02-2024;  Fone in-ear ;1;R$ 119,00;Elisa Santos - Loja física
+2024-02-18;"Notebook 14""";2;R$ 3.499,00;Diego Costa - Loja física
+18-02-2024;Headset;4;R$ 199,00;Fábio Almeida - E-commerce
+18/02/2024;Carregador turbo;1;R$ 79,00;Elisa Santos - Loja física
+2024-02-19;Teclado mecânico;3;R$ 299,00;Diego Costa - E-commerce
+19/02/2024;Mouse sem fio;1;R$ 89,00;Diego Costa - E-commerce
+2024-02-19;Teclado mecânico;1;R$ 299,00;Diego Costa - Marketplace
+2024-02-19;CARREGADOR TURBO;1;R$ 79,00;Diego Costa - E-commerce
+2024-02-19;"Monitor 24""";1;R$ 999,00;Diego Costa - Marketplace
+2024-02-19;Teclado mecânico;2;R$ 299,00;Bruno Lima - E-commerce
+20-02-2024;Smartwatch;3;R$ 599,00;Fábio Almeida - Loja física
+20-02-2024;"Monitor 24""";1;R$ 999,00;Ana Souza - Marketplace
+20-02-2024;"monitor 24""";1;R$ 999,00;Ana Souza - E-commerce
+20/02/2024;Smartphone;2;R$ 1.899,00;Carla Rocha - Loja física
+2024-02-20;Teclado mecânico;1;R$ 299,00;Bruno Lima - Loja física
+2024-02-20;Capa de celular;2;R$ 39,00;Bruno Lima - Marketplace
+2024-02-21;Impressora multifuncional;3;R$ 849,00;Bruno Lima - Loja física
+21-02-2024;  Fone in-ear ;1;R$ 119,00;Elisa Santos - Marketplace
+2024-02-21;Teclado mecânico;1;R$ 299,00;Carla Rocha - E-commerce
+21-02-2024;Teclado mecânico;3;R$ 299,00;Fábio Almeida - Marketplace
+21-02-2024;Teclado mecânico;3;R$ 299,00;Elisa Santos - E-commerce
+22/02/2024;Smartwatch;1;R$ 599,00;Elisa Santos - E-commerce
+22/02/2024;Capa de celular;1;R$ 39,00;Fábio Almeida - Loja física
+2024-02-22;Teclado mecânico;4;R$ 299,00;Fábio Almeida - E-commerce
+23-02-2024;Mesa para escritório;1;R$ 649,00;Bruno Lima - E-commerce
+2024-02-23;Carregador turbo;2;R$ 79,00;Fábio Almeida - E-commerce
+23-02-2024;  Fone in-ear ;1;R$ 119,00;Diego Costa - E-commerce
+2024-02-23;CARREGADOR TURBO;1;R$ 79,00;Ana Souza - Loja física
+23-02-2024;Smartwatch;5;R$ 599,00;Ana Souza - E-commerce
+2024-02-23;Carregador turbo;3;R$ 79,00;Carla Rocha - Loja física
+2024-02-23;Capa de celular;2;R$ 39,00;Carla Rocha - E-commerce
+23-02-2024;"NOTEBOOK 14""";2;R$ 3.499,00;Diego Costa - Loja física
+23/02/2024;Teclado mecânico;1;R$ 299,00;Bruno Lima - Marketplace
+23/02/2024;Capa de celular;1;R$ 39,00;Elisa Santos - Loja física
+23-02-2024;Cadeira gamer;4;R$ 899,00;Ana Souza - E-commerce
+24/02/2024;carregador turbo;4;R$ 79,00;Carla Rocha - Loja física
+2024-02-24;Capa de celular;;R$ 39,00;Ana Souza - E-commerce
+24-02-2024;"Monitor 24""";2;R$ 999,00;Elisa Santos - Marketplace
+24-02-2024;caixa de som bluetooth;2;R$ 259,00;Fábio Almeida - Loja física
+2024-02-24;  Headset ;1;R$ 199,00;Bruno Lima - Marketplace
+24-02-2024;"Monitor 24""";3;R$ 999,00;Fábio Almeida - E-commerce
+24-02-2024;Impressora multifuncional;1;R$ 849,00;Carla Rocha - E-commerce
+24/02/2024;Carregador turbo;3;R$ 79,00;Carla Rocha - Marketplace
+24/02/2024;Fone in-ear;1;R$ 119,00;Diego Costa - Loja física
+25/02/2024;SMARTPHONE;2;R$ 1.899,00;Ana Souza - Marketplace
+25-02-2024;Headset;2;R$ 199,00;Diego Costa - Marketplace
+2024-02-25;Capa de celular;2;R$ 39,00;Bruno Lima - E-commerce
+25-02-2024;Caixa de som Bluetooth;1;R$ 259,00;Carla Rocha - Marketplace
+25/02/2024;  Impressora multifuncional ;1;R$ 849,00;Diego Costa - E-commerce
+25/02/2024;Carregador turbo;2;R$ 79,00;Elisa Santos - E-commerce
+25/02/2024;Headset;2;R$ 199,00;Bruno Lima - Loja física
+2024-02-26;Caixa de som Bluetooth;5;R$ 259,00;Elisa Santos - E-commerce
+26/02/2024;"Notebook 14""";1;R$ 3.499,00;Diego Costa - Loja física
+26/02/2024;  Carregador turbo ;2;R$ 79,00;Diego Costa - Loja física
+26/02/2024;Fone in-ear;1;R$ 119,00;Diego Costa - Loja física
+2024-02-26;Teclado mecânico;2;R$ 299,00;Fábio Almeida - E-commerce
+26-02-2024;Caixa de som Bluetooth;1;R$ 259,00;Carla Rocha - Marketplace
+2024-02-26;CAPA DE CELULAR;3;R$ 39,00;Ana Souza - E-commerce
+2024-02-26;  Carregador turbo ;1;R$ 79,00;Elisa Santos - Loja física
+26/02/2024;Teclado mecânico;1;R$ 299,00;Fábio Almeida - E-commerce
+27-02-2024;Smartwatch;;R$ 599,00;Bruno Lima - Marketplace
+05/01/2024;Capa de celular;1;R$ 39,00;Diego Costa - E-commerce
+2024-02-19;CARREGADOR TURBO;1;R$ 79,00;Diego Costa - E-commerce
+11/01/2024;Carregador turbo;1;R$ 79,00;Elisa Santos - Loja física
+2024-01-20;Impressora multifuncional;3;R$ 849,00;Fábio Almeida - Loja física
+2024-02-07;FONE IN-EAR;1;R$ 119,00;Bruno Lima - Marketplace
+2024-01-05;"monitor 24""";1;R$ 999,00;Ana Souza - Marketplace
+26-01-2024;CARREGADOR TURBO;1;R$ 79,00;Elisa Santos - Loja física
+03-01-2024;webcam full hd;1;R$ 229,00;Bruno Lima - Marketplace
+28/01/2024;Impressora multifuncional;1;R$ 849,00;Bruno Lima - Loja física
+2024-01-21;carregador turbo;2;R$ 79,00;Fábio Almeida - Loja física
+18/01/2024;Fone in-ear;2;R$ 119,00;Carla Rocha - Loja física
+2024-01-23;Teclado mecânico;1;R$ 299,00;Elisa Santos - Marketplace
+2024-02-08;  Smartwatch ;1;R$ 599,00;Fábio Almeida - E-commerce
+01-01-2024;  Teclado mecânico ;1;R$ 299,00;Elisa Santos - Marketplace
+29/01/2024;Teclado mecânico;1;R$ 299,00;Diego Costa - Marketplace
